@@ -82,11 +82,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .topics-intro strong { color: var(--accent); font-size: 20px; font-weight: 700; }
 .topic-card { display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: center; overflow: hidden; border-radius: 3px; background: #fff; box-shadow: 0 2px 9px rgba(0,0,0,.15); cursor: pointer; transition: background-color .18s ease, box-shadow .18s ease; }
 .topic-more { display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin-top: 16px; color: var(--accent); font-size: 14px; font-weight: 500; }
-.topic-more > span { transition: transform .18s ease; }
+.topic-chevron { width: 6px; height: 6px; flex: 0 0 6px; margin-right: 2px; border-top: 1.5px solid currentColor; border-right: 1.5px solid currentColor; transform: rotate(45deg); }
 @media (hover: hover) {
   .topic-card:hover { background: #f6f8fb; box-shadow: 0 4px 14px rgba(36,61,93,.2); }
   .topic-card:hover .topic-more { text-decoration: underline; text-underline-offset: 3px; }
-  .topic-card:hover .topic-more > span { transform: translateX(3px); }
 }
 .topic-visual { display: grid; aspect-ratio: 4 / 3; padding: 10px; place-items: center; }
 .topic-visual img { display: block; width: 100%; height: 100%; object-fit: contain; }
@@ -225,7 +224,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .topic-card, .topic-more > span { transition: none; }
+  .topic-card { transition: none; }
 }
 
 @media print { body::before { display: none; } }
