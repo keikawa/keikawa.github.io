@@ -79,7 +79,6 @@ document.querySelector(".language-switch").setAttribute("aria-label", isJapanese
 document.querySelectorAll('[aria-label="External profiles"]').forEach((element) => {
   element.setAttribute("aria-label", isJapanese ? "外部プロフィール" : "External profiles");
 });
-document.querySelector(".back-to-top").setAttribute("aria-label", isJapanese ? "ページ上部へ" : "Back to top");
 const dialogClose = document.querySelector(".dialog-close");
 if (dialogClose) {
   dialogClose.textContent = isJapanese ? "閉じる ×" : "close ×";

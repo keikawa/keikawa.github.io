@@ -167,13 +167,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .presentation-entry a:is(:hover, :focus-visible),
 .all-research a:is(:hover, :focus-visible) { text-decoration: underline; }
 .site-footer { margin-top: 24px; }
-.footer-upper { position: relative; min-height: 118px; display: grid; place-items: center; background: #fff; }
+.footer-upper { min-height: 118px; display: grid; place-items: center; background: #fff; }
 .footer-social { display: flex; align-items: center; gap: 17px; }
 .footer-social a { display: grid; width: 30px; height: 36px; place-items: center; }
 .footer-social img { display: block; width: 26px; height: 26px; object-fit: contain; }
-.back-to-top { position: absolute; right: 38px; top: 50%; display: grid; width: 56px; height: 56px; translate: 0 -50%; place-items: center; border-radius: 50%; color: #fff; background: #999; box-shadow: 0 3px 9px rgba(0,0,0,.24); }
-.back-to-top span { margin-top: 8px; font-size: 27px; font-weight: 500; line-height: 1; }
-.back-to-top:hover { color: #fff; background: #7e7e7e; opacity: 1; }
 .footer-copyright { min-height: 50px; display: grid; place-items: center; padding: 12px 24px; color: #fff; background: #1e1e1e; font-size: 14px; font-weight: 400; text-align: center; }
 .award-dialog { width: fit-content; max-width: min(980px, 94vw); max-height: 92vh; padding: 0; border: 0; background: #fff; box-shadow: 0 24px 70px rgba(0,0,0,.3); }
 .award-dialog::backdrop { background: rgba(20,23,22,.7); }
@@ -225,11 +222,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .research-item { grid-template-columns: 1fr; gap: 18px; }
   .research-image { width: min(280px, 100%); height: auto; aspect-ratio: 10 / 7; }
   .research-title-line { align-items: flex-start; }
-  .footer-upper { min-height: 104px; padding: 0 72px 0 12px; }
+  .footer-upper { min-height: 104px; padding-inline: 12px; }
   .footer-social { gap: 8px; flex-wrap: wrap; justify-content: center; }
   .footer-social a { width: 26px; }
   .footer-social img { width: 23px; height: 23px; }
-  .back-to-top { right: 16px; width: 46px; height: 46px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
