@@ -8,6 +8,9 @@
 }
 
 * { box-sizing: border-box; }
+@media (forced-colors: none) {
+  ::selection { color: #183451; background-color: #cbdff3; }
+}
 html { scroll-behavior: smooth; }
 main > section[id], footer[id] { scroll-margin-top: calc(var(--header-height, 110px) + 12px); }
 body {
@@ -166,6 +169,20 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .journal-link:is(:hover, :focus-visible),
 .presentation-entry a:is(:hover, :focus-visible),
 .all-research a:is(:hover, :focus-visible) { text-decoration: underline; }
+.software-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 26px; }
+.software-list article { display: grid; grid-row: span 4; grid-template-rows: subgrid; }
+.software-preview { display: block; margin-bottom: 14px; }
+.software-preview img { display: block; width: 100%; aspect-ratio: 8 / 5; object-fit: cover; outline: 1px solid #20202016; outline-offset: -1px; }
+.software-preview .model-symbols { object-fit: contain; background-color: white; outline-color: #cbd0d5; }
+.software-list h3 { margin: 0; font-size: 17px; font-weight: 500; line-height: 1.4; text-wrap: balance; }
+.software-list p { margin: 8px 0 10px; font-size: 15px; font-weight: 400; line-height: 1.75; text-wrap: pretty; }
+.software-links { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: auto; font-size: 15px; }
+.software-links a { display: inline-flex; align-items: center; gap: 6px; padding-block: 4px; }
+.software-links a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 721px) and (max-width: 899px) {
+  .software-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .software-list article:nth-child(n+3) { margin-top: 28px; }
+}
 .site-footer { margin-top: 24px; }
 .footer-upper { min-height: 118px; display: grid; place-items: center; background: #fff; }
 .footer-social { display: flex; align-items: center; gap: 17px; }
@@ -205,6 +222,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .affiliation, .bio p { font-size: 16px; }
   .affiliation p[lang="ja"], .bio p[lang="ja"] { font-size: 15px; }
   .section { padding: 29px 0 40px; }
+  .software-list { grid-template-columns: 1fr; gap: 28px; }
+  .software-list article { display: block; grid-row: auto; }
+  .software-preview { margin-bottom: 10px; }
   .topic-list { gap: 18px; }
   .topic-card { grid-template-columns: 170px minmax(0, 1fr); }
   .research-item { grid-template-columns: 150px minmax(0, 1fr); gap: 20px; }
