@@ -240,6 +240,32 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .dialog-caption { display: flex; flex-wrap: wrap; gap: 4px 13px; margin: 0; padding: 11px 15px 13px; border-top: 1px solid var(--line); font-size: 13px; }
 .dialog-caption span { color: var(--muted); }
 
+/* While decoding, show only the backdrop. A slow request gets a small cancel control. */
+.award-dialog[aria-busy="true"] { background: transparent; box-shadow: none; }
+.award-dialog[aria-busy="true"] .dialog-caption { display: none; }
+.award-dialog[aria-busy="true"] .dialog-close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: transparent;
+  color: white;
+  font-size: 0;
+  animation: appear .12s .6s both;
+}
+.award-dialog[aria-busy="true"] .dialog-close::before {
+  content: "";
+  grid-area: 1 / 1;
+  width: 28px;
+  height: 28px;
+  border: 2px solid rgb(255 255 255 / 35%);
+  border-top-color: currentColor;
+  border-radius: 50%;
+}
+.award-dialog[aria-busy="true"] .dialog-close::after { content: "×"; grid-area: 1 / 1; font-size: 18px; }
+@keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+
 @media (min-width: 1441px) {
   body::before { background-image: url("assets/background-contours-wide.svg"); opacity: .85; }
 }
@@ -311,10 +337,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .pdf-button { transition: color .14s, background-color .14s, border-color .14s; }
   .topic-detail { animation: reveal-topic .16s ease-out; }
   @keyframes reveal-topic { from { opacity: .6; transform: translateY(3px); } }
-  .award-dialog[open], .award-dialog[open]::backdrop, .award-dialog img:not([hidden]) { animation: appear .15s ease-out; }
-  @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+  .award-dialog[open]::backdrop { animation: appear .16s ease-out; }
+  .award-dialog[open]:not([aria-busy]) { animation: appear .16s ease-out; }
+  .award-dialog[aria-busy="true"] .dialog-close::before { animation: award-wait .9s linear .6s infinite; }
+  @keyframes award-wait { to { transform: rotate(1turn); } }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .topic-card { transition: none; }
+  .award-dialog[aria-busy="true"] .dialog-close { animation-duration: 0s; }
 }

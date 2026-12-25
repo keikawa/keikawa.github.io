@@ -142,21 +142,40 @@ const dialogStatus = document.querySelector("#award-dialog-status");
 const dialogTitle = document.querySelector("#award-dialog-title");
 const dialogYear = document.querySelector("#award-dialog-year");
 let awardRequest = 0;
+let preparedAward;
 
 document.querySelectorAll(".award-link").forEach((button) => {
+  // Warm just the selected certificate. Use the same request on click.
+  const prepare = () => {
+    const previous = preparedAward?.image;
+    if (preparedAward?.button !== button || (previous.complete && !previous.naturalWidth)) {
+      const image = document.createElement("img");
+      image.src = button.dataset.image;
+      preparedAward = { button, image };
+    }
+    return preparedAward.image;
+  };
+  button.addEventListener("pointerenter", (event) => {
+    if (event.pointerType === "mouse") prepare();
+  });
+  button.addEventListener("pointerdown", prepare);
+  button.addEventListener("focus", () => {
+    if (button.matches(":focus-visible")) prepare();
+  });
+
   button.addEventListener("click", async () => {
     const request = ++awardRequest;
     const title = isJapanese ? button.dataset.titleJa : button.dataset.title;
-    // A fresh hidden element cannot paint the previous certificate while loading.
-    const image = document.createElement("img");
+    const image = prepare();
+    preparedAward = null;
     image.id = "award-dialog-image";
     image.hidden = true;
     image.alt = isJapanese ? `${title}の賞状` : `${title} certificate`;
-    image.src = button.dataset.image;
     dialogImage.replaceWith(image);
     dialogImage = image;
-    dialogStatus.textContent = isJapanese ? "読み込み中…" : "Loading…";
-    dialogStatus.hidden = false;
+    dialog.setAttribute("aria-busy", "true");
+    dialogStatus.hidden = true;
+    dialogStatus.textContent = "";
     dialogTitle.textContent = title;
     dialogYear.textContent = button.dataset.year;
     if (!dialog.open) dialog.showModal();
@@ -164,16 +183,19 @@ document.querySelectorAll(".award-link").forEach((button) => {
       await image.decode();
       if (request !== awardRequest || !dialog.open) return;
       image.hidden = false;
-      dialogStatus.hidden = true;
     } catch {
       if (request !== awardRequest || !dialog.open) return;
       dialogStatus.textContent = isJapanese ? "画像を読み込めませんでした。閉じて、もう一度お試しください。" : "The image could not be loaded. Please close and try again.";
+      dialogStatus.hidden = false;
     }
+    dialog.removeAttribute("aria-busy");
   });
 });
 
 dialog?.addEventListener("close", () => {
+  if (dialog.open) return;
   ++awardRequest;
+  dialog.removeAttribute("aria-busy");
   dialogImage.hidden = true;
   dialogStatus.hidden = true;
 });
