@@ -19,8 +19,8 @@ document.title = siteTitle;
 document.querySelectorAll("[data-en][data-ja]").forEach((element) => {
   element.textContent = element.dataset[language];
 });
-document.querySelectorAll("[data-alt-en][data-alt-ja]").forEach((image) => {
-  image.alt = isJapanese ? image.dataset.altJa : image.dataset.altEn;
+document.querySelectorAll("[data-alt-ja]").forEach((image) => {
+  if (isJapanese) image.alt = image.dataset.altJa;
 });
 
 document.querySelectorAll("a[data-href-en][data-href-ja]").forEach((link) => {
@@ -66,6 +66,21 @@ document.querySelectorAll(".research-body h3, .research-citation").forEach((elem
   element.lang = "en";
 });
 
+// Keep short Japanese technical terms intact, without prescribing line breaks.
+if (isJapanese) {
+  const terms = /(大容量光トランシーバ|波形サンプリング|DA\/AD変換|電子回路|光電協調設計基盤|シリコンフォトニクス)/;
+  document.querySelectorAll(".topic-content h3, .topic-detail h1").forEach((element) => {
+    const parts = element.textContent.split(terms);
+    element.replaceChildren(...parts.map((part, index) => {
+      if (index % 2 === 0) return part;
+      const term = document.createElement("span");
+      term.className = "technical-term";
+      term.textContent = part;
+      return term;
+    }));
+  });
+}
+
 const topicHeading = document.querySelector(".topic-detail h1");
 if (topicHeading) document.title = `${topicHeading.textContent} | ${isJapanese ? "川原 啓輔" : "Keisuke Kawahara"}`;
 const description = document.querySelector(".topic-detail-summary")?.textContent || (isJapanese
@@ -84,18 +99,6 @@ if (dialogClose) {
   dialogClose.textContent = isJapanese ? "閉じる ×" : "close ×";
   dialogClose.setAttribute("aria-label", isJapanese ? "賞状を閉じる" : "Close certificate");
 }
-const japaneseImageDescriptions = [
-  "電気光学イコライザを内蔵したシリコンスローライト変調器の構造模式図",
-  "シリコン光変調器と電子ドライバの一体実装",
-  "電子・光協調シミュレーションの設計フロー",
-  "シリコンフォトニック結晶スローライト光変調器",
-  "結合インダクタを用いた完全差動分布増幅器のチップ写真",
-  "インダクタレスCMOSアクティブバランのチップ写真",
-  "イメージ除去アナログマルチプレクサのチップ写真",
-];
-if (isJapanese) document.querySelectorAll(".research-image img").forEach((image, index) => {
-  image.alt = japaneseImageDescriptions[index] || image.alt;
-});
 
 // Account for wrapping navigation, language changes, and font loading.
 const header = document.querySelector(".site-header");

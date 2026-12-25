@@ -12,9 +12,9 @@
     <meta property="og:image" content="assets/og.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&amp;family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=software4">
-    <script src="script.js?v=footer2" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300..700&amp;family=Roboto:wght@300..700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=editorial1">
+    <script src="script.js?v=editorial1" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -109,7 +109,10 @@
         <p class="topics-intro"><span data-en="My research focuses on " data-ja="光と電子の設計を結びつける「">My research focuses on </span><strong data-en="electronic–photonic co-design" data-ja="光電協調設計">electronic–photonic co-design</strong><span data-en=" for integrated circuits. My work combines transistor-level design of high-speed analog circuits, photonic device and circuit design, and digital signal processing. By bridging electronics and photonics and harnessing the strengths of both, I aim to create hardware that enables next-generation communications and computing. I also develop device models and simulation environments to expand these design possibilities." data-ja="」を軸に、集積回路の研究に取り組んでいます。高速アナログ回路のトランジスタレベル設計、光デバイス・光回路設計、デジタル信号処理を技術基盤に、光と電子の境界を越え、それぞれの力を最大限に引き出すことで、次世代の通信と計算を切り拓くハードウェアの実現を目指しています。こうした設計の可能性を広げるため、デバイスモデルやシミュレーション環境の開発にも取り組んでいます。"> for integrated circuits. My work combines transistor-level design of high-speed analog circuits, photonic device and circuit design, and digital signal processing. By bridging electronics and photonics and harnessing the strengths of both, I aim to create hardware that enables next-generation communications and computing. I also develop device models and simulation environments to expand these design possibilities.</span></p>
         <div class="topic-list">
           <a class="topic-card" href="topics/optical-transceivers.html" data-keep-language aria-labelledby="topic-1">
-            <div class="topic-visual" aria-hidden="true"><img src="assets/topics/optical-transceivers-v2.webp" alt="" width="660" height="495"></div>
+            <picture class="topic-visual" aria-hidden="true">
+              <source type="image/svg+xml" srcset="assets/topics/differential-driver.svg">
+              <img src="assets/topics/optical-transceivers-v2.webp" alt="" width="660" height="495">
+            </picture>
             <div class="topic-content">
               <h3 id="topic-1" data-en="Optical Transceivers for Data Centers" data-ja="データセンター向け大容量光トランシーバ">Optical Transceivers for Data Centers</h3>
               <small data-en="Co-design of optical modulators and their electronic drivers enables high-speed, low-power optical transceivers. The research spans silicon, thin-film lithium niobate, and EML (EA-DFB) devices, drawing on slow light and traveling-wave electrodes." data-ja="シリコン、薄膜LN、EML（EA-DFB）などの光変調器と駆動電子回路を一体的に設計し、スローライトや進行波電極を活用することで、高速かつ低消費電力な光トランシーバを実現します。">Co-design of optical modulators and their electronic drivers enables high-speed, low-power optical transceivers. The research spans silicon, thin-film lithium niobate, and EML (EA-DFB) devices, drawing on slow light and traveling-wave electrodes.</small>
@@ -117,7 +120,10 @@
             </div>
           </a>
           <a class="topic-card" href="topics/broadband-conversion.html" data-keep-language aria-labelledby="topic-2">
-            <div class="topic-visual" aria-hidden="true"><img src="assets/topics/broadband-conversion-v2.webp" alt="" width="660" height="495"></div>
+            <picture class="topic-visual" aria-hidden="true">
+              <source type="image/svg+xml" srcset="assets/topics/parallel-modulators.svg">
+              <img src="assets/topics/broadband-conversion-v2.webp" alt="" width="660" height="495">
+            </picture>
             <div class="topic-content">
               <h3 id="topic-2" data-en="Broadband D/A and A/D Conversion and Sampling" data-ja="超広帯域DA/AD変換・波形サンプリング">Broadband D/A and A/D Conversion and Sampling</h3>
               <small data-en="The goal is to generate and measure broadband signals beyond the speed limits of electronic devices. The approach combines photonic devices and electronic circuits for multiplexing and frequency conversion." data-ja="光デバイスと電子回路を組み合わせた多重化や周波数変換により、電子デバイスの速度限界を超える広帯域信号の生成・計測を目指します。">The goal is to generate and measure broadband signals beyond the speed limits of electronic devices. The approach combines photonic devices and electronic circuits for multiplexing and frequency conversion.</small>
@@ -125,7 +131,10 @@
             </div>
           </a>
           <a class="topic-card" href="topics/silicon-photonics-electronics.html" data-keep-language aria-labelledby="topic-3">
-            <div class="topic-visual" aria-hidden="true"><img src="assets/topics/silicon-photonics-electronics.webp" alt="" width="660" height="495"></div>
+            <picture class="topic-visual" aria-hidden="true">
+              <source type="image/svg+xml" srcset="assets/topics/monitor-control.svg">
+              <img src="assets/topics/silicon-photonics-electronics.webp" alt="" width="660" height="495">
+            </picture>
             <div class="topic-content">
               <h3 id="topic-3" data-en="Electronic Circuits on Silicon Photonics" data-ja="シリコンフォトニクス上の電子回路">Electronic Circuits on Silicon Photonics</h3>
               <small data-en="Electronic circuits built in silicon photonics processes provide local measurement and control for photonic circuits. This reduces external wiring and supports larger-scale photonic integration." data-ja="シリコンフォトニクスの製造プロセスで電子回路を実現し、光回路の近傍での計測・制御を可能にすることで、外部との配線を減らし、光集積回路の大規模化につなげます。">Electronic circuits built in silicon photonics processes provide local measurement and control for photonic circuits. This reduces external wiring and supports larger-scale photonic integration.</small>
@@ -133,7 +142,10 @@
             </div>
           </a>
           <a class="topic-card" href="topics/ai-codesign.html" data-keep-language aria-labelledby="topic-4">
-            <div class="topic-visual" aria-hidden="true"><img src="assets/topics/ai-codesign-v2.webp" alt="" width="660" height="495"></div>
+            <picture class="topic-visual" aria-hidden="true">
+              <source type="image/svg+xml" srcset="assets/topics/layout-model.svg">
+              <img src="assets/topics/ai-codesign-v2.webp" alt="" width="660" height="495">
+            </picture>
             <div class="topic-content">
               <h3 id="topic-4" data-en="AI-Friendly Electronic–Photonic Co-Design Platform" data-ja="AIフレンドリーな光電協調設計基盤">AI-Friendly Electronic–Photonic Co-Design Platform</h3>
               <small data-en="This work develops an EDA platform for co-design that makes photonic and electronic device models and simulation environments readily usable by AI tools. The goal is to streamline and improve the design of integrated electronic–photonic circuits." data-ja="光・電子デバイスのモデルやシミュレーション環境をAIが扱いやすい形に整え、光電融合集積回路の設計を効率化・高度化するEDA基盤を構築します。">This work develops an EDA platform for co-design that makes photonic and electronic device models and simulation environments readily usable by AI tools. The goal is to streamline and improve the design of integrated electronic–photonic circuits.</small>
@@ -148,12 +160,18 @@
         <p class="publications-intro" data-en="My research has been published in leading journals from IEEE, Optica, and Springer Nature, and presented at major international conferences in photonics, electronic circuits, and microwave engineering, including OFC, ECOC, OECC, ISCAS, and RWW. I am the first and corresponding author of all papers listed below." data-ja="研究成果を、IEEE、Optica、Springer Natureなどが刊行する主要学術誌、およびOFC、ECOC、OECC、ISCAS、RWWなど、フォトニクス・電子回路・マイクロ波の各分野を代表する国際会議で発表しています。以下に、筆頭・責任著者として発表した論文を紹介します。">My research has been published in leading journals from IEEE, Optica, and Springer Nature, and presented at major international conferences in photonics, electronic circuits, and microwave engineering, including OFC, ECOC, OECC, ISCAS, and RWW. I am the first and corresponding author of all papers listed below.</p>
         <div class="research-list">
           <article class="research-item">
-            <div class="research-image"><img src="assets/research/eo-equalizer-structure.png" alt="Schematic structure of the slow-light silicon modulator with a built-in electro-optic equalizer"></div>
+            <div class="research-image"><img src="assets/research/eo-equalizer-structure.png" data-alt-ja="電気光学イコライザを内蔵したシリコンスローライト変調器の構造模式図" alt="Schematic structure of the slow-light silicon modulator with a built-in electro-optic equalizer"></div>
             <div class="research-body">
               <h3>Reduced-DSP 200G/λ low-voltage slow-light silicon modulator enabled by built-in EO equalizer</h3>
               <p class="research-authors" lang="en"><strong>K. Kawahara</strong>, T. Tsuchizawa, N. Yamamoto, Y. Maegami, K. Yamada, N. Nishiyama, and T. Baba</p>
-              <p class="research-citation"><a class="journal-link" href="https://doi.org/10.1038/s41467-026-78128-1" target="_blank" rel="noreferrer"><em>Nature Communications</em></a>, vol. 17, Art. no. 10446, Oct. 2026. <a class="pdf-button" href="assets/papers/2026-eo-equalizer-slow-light-modulator.pdf" target="_blank" rel="noreferrer">PDF</a></p>
-              <p class="conference-links"><span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://opg.optica.org/abstract.cfm?uri=OFC-2026-M2A.5" target="_blank" rel="noreferrer">OFC 2026</a></span></span><span class="presentation-resources"><a class="pdf-button" href="assets/slides/2026-ofc-eo-equalizer.pdf" target="_blank" rel="noreferrer" aria-label="OFC 2026 slides (PDF)">Slide</a></span></p>
+              <p class="research-citation">
+                <span><a class="journal-link" href="https://doi.org/10.1038/s41467-026-78128-1" target="_blank" rel="noreferrer"><em>Nature Communications</em></a>, vol. 17, Art. no. 10446, <span class="citation-date">Oct. 2026.</span></span>
+                <span class="publication-resources"><a class="pdf-button" href="assets/papers/2026-eo-equalizer-slow-light-modulator.pdf" target="_blank" rel="noreferrer">PDF</a></span>
+              </p>
+              <p class="conference-links">
+                <span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://opg.optica.org/abstract.cfm?uri=OFC-2026-M2A.5" target="_blank" rel="noreferrer">OFC 2026</a></span></span>
+                <span class="presentation-resources"><a class="pdf-button" href="assets/slides/2026-ofc-eo-equalizer.pdf" target="_blank" rel="noreferrer" aria-label="OFC 2026 slides (PDF)" title="OFC 2026 slides (PDF)">Slide</a></span>
+              </p>
               <p class="research-press">
                 <a class="press-link" href="https://www.isct.ac.jp/en/news/vsmnffn1gr7j" data-href-en="https://www.isct.ac.jp/en/news/vsmnffn1gr7j" data-href-ja="https://www.isct.ac.jp/ja/news/6g6ouecyed3j" target="_blank" rel="noreferrer"><svg class="press-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5 3h17v16a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V7h3V3ZM5 9H4v10a1 1 0 0 0 1 1V9Zm3-3v3h11V6H8Zm0 6v6h5v-6H8Zm7 0v2h4v-2h-4Zm0 4v2h4v-2h-4Z"/></svg><span data-en="Press release" data-ja="プレスリリース">Press release</span></a>,
                 <a class="press-link" href="https://www.eurekalert.org/news-releases/1150586" target="_blank" rel="noreferrer"><svg class="press-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5 3h17v16a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V7h3V3ZM5 9H4v10a1 1 0 0 0 1 1V9Zm3-3v3h11V6H8Zm0 6v6h5v-6H8Zm7 0v2h4v-2h-4Zm0 4v2h4v-2h-4Z"/></svg>EurekAlert!</a>,
@@ -165,34 +183,52 @@
           </article>
 
           <article class="research-item">
-            <div class="research-image"><img src="assets/research/compact-transmitter-package.jpg" alt="Co-packaged silicon photonic modulator and electronic driver"></div>
+            <div class="research-image"><img src="assets/research/compact-transmitter-package.jpg" data-alt-ja="シリコン光変調器と電子ドライバの一体実装" alt="Co-packaged silicon photonic modulator and electronic driver"></div>
             <div class="research-body">
               <h3>High-Efficiency Compact Optical Transmitter With a Total Bit Energy of 0.78 pJ/Bit Including Silicon Slow-Light Modulator and Open-Collector Current-Mode Driver</h3>
               <p class="research-authors" lang="en"><strong>K. Kawahara</strong>, T. Tsuchizawa, N. Yamamoto, Y. Maegami, K. Yamada, S. Hara, and T. Baba</p>
-              <p class="research-citation"><a class="journal-link" href="https://doi.org/10.1109/JSTQE.2025.3640645" target="_blank" rel="noreferrer"><em>IEEE Journal of Selected Topics in Quantum Electronics</em></a>, vol. 32, no. 2, Art. no. 3400111, Mar./Apr. 2026. <a class="pdf-button" href="assets/papers/2026-compact-optical-transmitter.pdf" target="_blank" rel="noreferrer">PDF</a></p>
-              <p class="conference-links"><span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://doi.org/10.23919/OECC/PSC62146.2025.11110745" target="_blank" rel="noreferrer">OECC 2025 (Post-deadline)</a></span>, <span class="presentation-entry"><a href="https://ieeexplore.ieee.org/document/10926330" target="_blank" rel="noreferrer">ECOC 2024</a></span></span><span class="presentation-resources"><a class="pdf-button" href="assets/slides/2025-oecc-compact-transmitter.pdf" target="_blank" rel="noreferrer" aria-label="OECC 2025 post-deadline slides (PDF)">Slide</a> <a class="pdf-button" href="assets/slides/2024-ecoc-compact-transmitter-poster.pdf" target="_blank" rel="noreferrer" aria-label="ECOC 2024 poster (PDF, 34 MB)" title="PDF · 34 MB">Poster</a></span></p>
+              <p class="research-citation">
+                <span><a class="journal-link" href="https://doi.org/10.1109/JSTQE.2025.3640645" target="_blank" rel="noreferrer"><em>IEEE Journal of Selected Topics in Quantum Electronics</em></a>, vol. 32, no. 2, Art. no. 3400111, <span class="citation-date">Mar./Apr. 2026.</span></span>
+                <span class="publication-resources"><a class="pdf-button" href="assets/papers/2026-compact-optical-transmitter.pdf" target="_blank" rel="noreferrer">PDF</a></span>
+              </p>
+              <p class="conference-links">
+                <span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://doi.org/10.23919/OECC/PSC62146.2025.11110745" target="_blank" rel="noreferrer">OECC 2025 (Post-deadline)</a></span>, <span class="presentation-entry"><a href="https://ieeexplore.ieee.org/document/10926330" target="_blank" rel="noreferrer">ECOC 2024</a></span></span>
+                <span class="presentation-resources"><a class="pdf-button" href="assets/slides/2025-oecc-compact-transmitter.pdf" target="_blank" rel="noreferrer" aria-label="OECC 2025 post-deadline slides (PDF)" title="OECC 2025 post-deadline slides (PDF)">Slide</a> <a class="pdf-button" href="assets/slides/2024-ecoc-compact-transmitter-poster.pdf" target="_blank" rel="noreferrer" aria-label="ECOC 2024 poster (PDF, 34 MB)" title="PDF · 34 MB">Poster</a></span>
+              </p>
               <p class="research-awards"><button class="award-link" type="button" data-image="assets/awards/pdw-hot-topics-2025.jpg" data-title="PDW Hot Topics Presentation" data-title-ja="PDWホットトピックス講演" data-year="2025">PDW Hot Topics Presentation</button></p>
             </div>
           </article>
 
           <article class="research-item">
-            <div class="research-image"><img src="assets/research/electro-optic-co-design.png" alt="Electronics-photonics co-design workflow used for electro-optic co-simulation"></div>
+            <div class="research-image"><img src="assets/research/electro-optic-co-design.png" data-alt-ja="電子・光協調シミュレーションの設計フロー" alt="Electronics-photonics co-design workflow used for electro-optic co-simulation"></div>
             <div class="research-body">
               <h3>Electro-Optic Co-Simulation in High-Speed Silicon Photonics Transceiver Design Using Standard Electronic Circuit Simulator</h3>
               <p class="research-authors" lang="en"><strong>K. Kawahara</strong> and T. Baba</p>
-              <p class="research-citation"><a class="journal-link" href="https://doi.org/10.1109/JMW.2025.3576358" target="_blank" rel="noreferrer"><em>IEEE Journal of Microwaves</em></a>, vol. 5, no. 4, pp. 983–995, 2025. <a class="pdf-button" href="assets/papers/2025-electro-optic-co-simulation.pdf" target="_blank" rel="noreferrer">PDF</a> <a class="pdf-button" href="https://github.com/keikawa/Verilog-A-photonic-model-library" target="_blank" rel="noreferrer" title="Verilog-A photonic model library on GitHub">Code</a></p>
-              <p class="conference-links"><span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry">IEEE RWW 2026 (Invited)</span>, <span class="presentation-entry"><a href="https://doi.org/10.1117/12.3043996" target="_blank" rel="noreferrer">SPIE Photonics West 2025</a></span>, <span class="presentation-entry"><a href="https://doi.org/10.1109/NEMO56117.2023.10202301" target="_blank" rel="noreferrer">IEEE NEMO 2023</a></span></span><span class="presentation-resources"><a class="pdf-button" href="assets/slides/2026-rww-electro-optic-co-simulation.pdf" target="_blank" rel="noreferrer" aria-label="IEEE RWW 2026 invited presentation slides (PDF)">Slide</a> <a class="pdf-button" href="assets/slides/2023-nemo-electro-optic-co-simulation.pdf" target="_blank" rel="noreferrer" aria-label="IEEE NEMO 2023 slides (PDF)">Slide</a></span></p>
+              <p class="research-citation">
+                <span><a class="journal-link" href="https://doi.org/10.1109/JMW.2025.3576358" target="_blank" rel="noreferrer"><em>IEEE Journal of Microwaves</em></a>, vol. 5, no. 4, pp. 983–995, 2025.</span>
+                <span class="publication-resources"><a class="pdf-button" href="assets/papers/2025-electro-optic-co-simulation.pdf" target="_blank" rel="noreferrer">PDF</a> <a class="pdf-button" href="https://github.com/keikawa/Verilog-A-photonic-model-library" target="_blank" rel="noreferrer" title="Verilog-A photonic model library on GitHub">Code</a></span>
+              </p>
+              <p class="conference-links">
+                <span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry">IEEE RWW 2026 (Invited)</span>, <span class="presentation-entry"><a href="https://doi.org/10.1117/12.3043996" target="_blank" rel="noreferrer">SPIE Photonics West 2025</a></span>, <span class="presentation-entry"><a href="https://doi.org/10.1109/NEMO56117.2023.10202301" target="_blank" rel="noreferrer">IEEE NEMO 2023</a></span></span>
+                <span class="presentation-resources"><a class="pdf-button" href="assets/slides/2026-rww-electro-optic-co-simulation.pdf" target="_blank" rel="noreferrer" aria-label="IEEE RWW 2026 invited presentation slides (PDF)" title="IEEE RWW 2026 invited presentation slides (PDF)">Slide</a> <a class="pdf-button" href="assets/slides/2023-nemo-electro-optic-co-simulation.pdf" target="_blank" rel="noreferrer" aria-label="IEEE NEMO 2023 slides (PDF)" title="IEEE NEMO 2023 slides (PDF)">Slide</a></span>
+              </p>
               <p class="research-awards"><button class="award-link" type="button" data-image="assets/awards/social-change-challenge-2025.jpg" data-title="Social Change Challenge Award" data-title-ja="社会変革チャレンジ賞" data-year="2025">Social Change Challenge Award</button></p>
             </div>
           </article>
 
           <article class="research-item">
-            <div class="research-image"><img src="assets/research/slow-light-modulator.jpg" alt="Silicon photonic crystal slow-light optical modulator"></div>
+            <div class="research-image"><img src="assets/research/slow-light-modulator.jpg" data-alt-ja="シリコンフォトニック結晶スローライト光変調器" alt="Silicon photonic crystal slow-light optical modulator"></div>
             <div class="research-body">
               <h3>High-Speed, Low-Voltage, Low-Bit-Energy Silicon Photonic Crystal Slow-Light Modulator With Impedance-Engineered Distributed Electrodes</h3>
               <p class="research-authors" lang="en"><strong>K. Kawahara</strong>, T. Tsuchizawa, N. Yamamoto, Y. Maegami, K. Yamada, S. Hara, and T. Baba</p>
-              <p class="research-citation"><a class="journal-link" href="https://doi.org/10.1364/OPTICA.531372" target="_blank" rel="noreferrer"><em>Optica</em></a>, vol. 11, no. 9, pp. 1212–1219, Sep. 2024. <a class="pdf-button" href="assets/papers/2024-slow-light-modulator.pdf" target="_blank" rel="noreferrer">PDF</a></p>
-              <p class="conference-links"><span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://opg.optica.org/abstract.cfm?uri=ofc-2024-M2D.5" target="_blank" rel="noreferrer">OFC 2024</a></span></span><span class="presentation-resources"><a class="pdf-button" href="assets/slides/2024-ofc-slow-light-modulator.pdf" target="_blank" rel="noreferrer" aria-label="OFC 2024 slides (PDF)">Slide</a></span></p>
+              <p class="research-citation">
+                <span><a class="journal-link" href="https://doi.org/10.1364/OPTICA.531372" target="_blank" rel="noreferrer"><em>Optica</em></a>, vol. 11, no. 9, pp. 1212–1219, <span class="citation-date">Sep. 2024.</span></span>
+                <span class="publication-resources"><a class="pdf-button" href="assets/papers/2024-slow-light-modulator.pdf" target="_blank" rel="noreferrer">PDF</a></span>
+              </p>
+              <p class="conference-links">
+                <span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://opg.optica.org/abstract.cfm?uri=ofc-2024-M2D.5" target="_blank" rel="noreferrer">OFC 2024</a></span></span>
+                <span class="presentation-resources"><a class="pdf-button" href="assets/slides/2024-ofc-slow-light-modulator.pdf" target="_blank" rel="noreferrer" aria-label="OFC 2024 slides (PDF)" title="OFC 2024 slides (PDF)">Slide</a></span>
+              </p>
               <p class="research-awards">
                 <button class="award-link" type="button" data-image="assets/awards/niwa-yasujiro-paper-award-2025.jpg" data-title="Yasujiro Niwa Memorial Paper Award" data-title-ja="丹羽保次郎記念論文賞" data-year="2025">Yasujiro Niwa Memorial Paper Award</button>,
                 <button class="award-link" type="button" data-image="assets/awards/jsap-presentation-award-2024.jpg" data-title="JSAP Excellent Presentation Award" data-title-ja="応用物理学会 講演奨励賞" data-year="2024">JSAP Excellent Presentation Award</button>,
@@ -203,22 +239,34 @@
           </article>
 
           <article class="research-item">
-            <div class="research-image"><img src="assets/research/distributed-amplifier.jpg" alt="Micrograph of the compact fully-differential distributed amplifier with coupled inductors"></div>
+            <div class="research-image"><img src="assets/research/distributed-amplifier.jpg" data-alt-ja="結合インダクタを用いた完全差動分布増幅器のチップ写真" alt="Micrograph of the compact fully-differential distributed amplifier with coupled inductors"></div>
             <div class="research-body">
               <h3>A Compact Fully-Differential Distributed Amplifier With Coupled Inductors in 0.18-µm CMOS Technology</h3>
               <p class="research-authors" lang="en"><strong>K. Kawahara</strong>, Y. Umeda, K. Takano, and S. Hara</p>
-              <p class="research-citation"><a class="journal-link" href="https://doi.org/10.1587/transele.2023MMP0006" target="_blank" rel="noreferrer"><em>IEICE Transactions on Electronics</em></a>, vol. E106-C, no. 11, pp. 669–676, Nov. 2023. <a class="pdf-button" href="assets/papers/2023-distributed-amplifier.pdf" target="_blank" rel="noreferrer">PDF</a></p>
-              <p class="conference-links"><span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://doi.org/10.1109/ISCAS51556.2021.9401302" target="_blank" rel="noreferrer">IEEE ISCAS 2021</a></span></span><span class="presentation-resources"><a class="pdf-button" href="assets/slides/2021-iscas-distributed-amplifier.pdf" target="_blank" rel="noreferrer" aria-label="IEEE ISCAS 2021 slides (PDF)">Slide</a></span></p>
+              <p class="research-citation">
+                <span><a class="journal-link" href="https://doi.org/10.1587/transele.2023MMP0006" target="_blank" rel="noreferrer"><em>IEICE Transactions on Electronics</em></a>, vol. E106-C, no. 11, pp. 669–676, <span class="citation-date">Nov. 2023.</span></span>
+                <span class="publication-resources"><a class="pdf-button" href="assets/papers/2023-distributed-amplifier.pdf" target="_blank" rel="noreferrer">PDF</a></span>
+              </p>
+              <p class="conference-links">
+                <span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://doi.org/10.1109/ISCAS51556.2021.9401302" target="_blank" rel="noreferrer">IEEE ISCAS 2021</a></span></span>
+                <span class="presentation-resources"><a class="pdf-button" href="assets/slides/2021-iscas-distributed-amplifier.pdf" target="_blank" rel="noreferrer" aria-label="IEEE ISCAS 2021 slides (PDF)" title="IEEE ISCAS 2021 slides (PDF)">Slide</a></span>
+              </p>
             </div>
           </article>
 
           <article class="research-item">
-            <div class="research-image"><img src="assets/research/active-balun.jpg" alt="Chip micrograph of the fabricated inductor-less CMOS active balun"></div>
+            <div class="research-image"><img src="assets/research/active-balun.jpg" data-alt-ja="インダクタレスCMOSアクティブバランのチップ写真" alt="Chip micrograph of the fabricated inductor-less CMOS active balun"></div>
             <div class="research-body">
               <h3>A 0.0058-mm² Inductor-Less CMOS Active Balun With Gain and Phase Errors Within −0.1 ± 0.2 dB and −0.18 ± 1.17° From DC to 8 GHz</h3>
               <p class="research-authors" lang="en"><strong>K. Kawahara</strong>, Y. Umeda, K. Takano, and S. Hara</p>
-              <p class="research-citation"><a class="journal-link" href="https://doi.org/10.1109/TCSI.2023.3257089" target="_blank" rel="noreferrer"><em>IEEE Transactions on Circuits and Systems I: Regular Papers</em></a>, vol. 70, no. 6, pp. 2317–2330, Jun. 2023. <a class="pdf-button" href="assets/papers/2023-active-balun-author-manuscript.pdf" target="_blank" rel="noreferrer" title="Author manuscript">PDF</a></p>
-              <p class="conference-links"><span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://doi.org/10.1109/MWSCAS47672.2021.9531759" target="_blank" rel="noreferrer">IEEE MWSCAS 2021</a></span></span><span class="presentation-resources"><a class="pdf-button" href="assets/slides/2021-mwscas-active-balun.pdf" target="_blank" rel="noreferrer" aria-label="IEEE MWSCAS 2021 slides (PDF)">Slide</a></span></p>
+              <p class="research-citation">
+                <span><a class="journal-link" href="https://doi.org/10.1109/TCSI.2023.3257089" target="_blank" rel="noreferrer"><em>IEEE Transactions on Circuits and Systems I: Regular Papers</em></a>, vol. 70, no. 6, pp. 2317–2330, <span class="citation-date">Jun. 2023.</span></span>
+                <span class="publication-resources"><a class="pdf-button" href="assets/papers/2023-active-balun-author-manuscript.pdf" target="_blank" rel="noreferrer" title="Author manuscript">PDF</a></span>
+              </p>
+              <p class="conference-links">
+                <span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://doi.org/10.1109/MWSCAS47672.2021.9531759" target="_blank" rel="noreferrer">IEEE MWSCAS 2021</a></span></span>
+                <span class="presentation-resources"><a class="pdf-button" href="assets/slides/2021-mwscas-active-balun.pdf" target="_blank" rel="noreferrer" aria-label="IEEE MWSCAS 2021 slides (PDF)" title="IEEE MWSCAS 2021 slides (PDF)">Slide</a></span>
+              </p>
               <p class="research-awards">
                 <button class="award-link" type="button" data-image="assets/awards/ieice-academic-encouragement-2022.jpg" data-title="IEICE Young Researcher’s Award" data-title-ja="電子情報通信学会 学術奨励賞" data-year="2022">IEICE Young Researcher’s Award</button>,
                 <button class="award-link" type="button" data-image="assets/awards/mw-student-presentation-award-2022.jpg" data-title="MW Technical Committee Student Research Award" data-title-ja="MW研究会 学生研究優秀発表賞" data-year="2022">MW Technical Committee Student Research Award</button>,
@@ -228,12 +276,18 @@
           </article>
 
           <article class="research-item">
-            <div class="research-image"><img src="assets/research/analog-integrated-circuits.jpg" alt="Chip micrograph of the image-rejection analog multiplexer"></div>
+            <div class="research-image"><img src="assets/research/analog-integrated-circuits.jpg" data-alt-ja="イメージ除去アナログマルチプレクサのチップ写真" alt="Chip micrograph of the image-rejection analog multiplexer"></div>
             <div class="research-body">
               <h3>Bandwidth Tripler: Broadband Signal Generation With an Image-Rejection Analog Multiplexer for Fiber Optic Transmitters</h3>
               <p class="research-authors" lang="en"><strong>K. Kawahara</strong>, J. Sawada, T. Kamo, Y. Umeda, K. Takano, and S. Hara</p>
-              <p class="research-citation"><a class="journal-link" href="https://doi.org/10.1109/TMTT.2022.3190480" target="_blank" rel="noreferrer"><em>IEEE Transactions on Microwave Theory and Techniques</em></a>, vol. 71, no. 1, pp. 22–34, Jan. 2023. <a class="pdf-button" href="assets/papers/2023-bandwidth-tripler-author-manuscript.pdf" target="_blank" rel="noreferrer" title="Author manuscript">PDF</a></p>
-              <p class="conference-links"><span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://doi.org/10.1109/RWS53089.2022.9719979" target="_blank" rel="noreferrer">IEEE RWS 2022</a></span></span><span class="presentation-resources"><a class="pdf-button" href="assets/slides/2022-rws-bandwidth-tripler.pdf" target="_blank" rel="noreferrer" aria-label="IEEE RWS 2022 slides (PDF)">Slide</a></span></p>
+              <p class="research-citation">
+                <span><a class="journal-link" href="https://doi.org/10.1109/TMTT.2022.3190480" target="_blank" rel="noreferrer"><em>IEEE Transactions on Microwave Theory and Techniques</em></a>, vol. 71, no. 1, pp. 22–34, <span class="citation-date">Jan. 2023.</span></span>
+                <span class="publication-resources"><a class="pdf-button" href="assets/papers/2023-bandwidth-tripler-author-manuscript.pdf" target="_blank" rel="noreferrer" title="Author manuscript">PDF</a></span>
+              </p>
+              <p class="conference-links">
+                <span class="conference-summary"><span class="conference-label">Related presentation:</span> <span class="presentation-entry"><a href="https://doi.org/10.1109/RWS53089.2022.9719979" target="_blank" rel="noreferrer">IEEE RWS 2022</a></span></span>
+                <span class="presentation-resources"><a class="pdf-button" href="assets/slides/2022-rws-bandwidth-tripler.pdf" target="_blank" rel="noreferrer" aria-label="IEEE RWS 2022 slides (PDF)" title="IEEE RWS 2022 slides (PDF)">Slide</a></span>
+              </p>
               <p class="research-awards">
                 <button class="award-link" type="button" data-image="assets/awards/mtts-young-engineer-2024.jpg" data-title="IEEE MTT-S Japan Young Engineer Award" data-title-ja="IEEE MTT-S Japan Young Engineer Award" data-year="2024">IEEE MTT-S Japan Young Engineer Award</button>,
                 <button class="award-link" type="button" data-image="assets/awards/ieice-academic-encouragement-2022.jpg" data-title="IEICE Young Researcher’s Award" data-title-ja="電子情報通信学会 学術奨励賞" data-year="2022">IEICE Young Researcher’s Award</button>

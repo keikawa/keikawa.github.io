@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 495">
+  <title>Two-bit thermometer encoding, three electronic drivers, parallel optical modulators and a four-level eye</title>
+  <defs>
+    <g id="modulator">
+      <g fill="none" stroke="#68a9d6" stroke-width="11">
+        <path d="M-98 0h18c18 0 16-27 38-27h84c22 0 20 27 38 27h18"/>
+        <path d="M-80 0c18 0 16 27 38 27h84c22 0 20-27 38-27"/>
+      </g>
+      <path fill="#254568" d="M-38-39h76v24h-76zM-38 15h76v24h-76z"/>
+    </g>
+    <g id="transitions" fill="none" stroke="#65a5d2" stroke-width="5">
+      <path d="M0 0C27 0 23 45 61 45M0 45C27 45 23 0 61 0"/>
+      <path d="M0 45C27 45 23 90 61 90M0 90C27 90 23 45 61 45"/>
+      <path d="M0 90C27 90 23 135 61 135M0 135C27 135 23 90 61 90"/>
+      <path d="M0 0C30 0 24 135 61 135M0 135C30 135 24 0 61 0" opacity=".72"/>
+    </g>
+    <g id="driver" stroke="#34597c" stroke-width="8" stroke-linejoin="round">
+      <path d="M0 -30L52 0L0 30Z" fill="#34597c"/>
+      <path d="M52 0H70"/>
+    </g>
+  </defs>
+
+  <!-- Functional view of the 2-to-3 thermometer encoder, not a gate-level implementation.
+       Top to bottom: B0 OR B1, B1, B0 AND B1. Retiming omitted at thumbnail size. -->
+  <g transform="translate(4 0) scale(.9 1)">
+    <g stroke="#34597c" stroke-width="8" stroke-linejoin="round" fill="none">
+      <path d="M18 193H53M18 303H88M120 119H53V377H116M120 154H88V342H116"/>
+      <path d="M110 101Q129 136 110 171Q164 171 184 136Q164 101 110 101Z" fill="#d8e9f4"/>
+      <path d="M116 327H148A33 33 0 0 1 148 393H116Z" fill="#d8e9f4"/>
+      <path d="M184 136H205M88 248H205M181 360H205"/>
+    </g>
+    <g fill="#34597c">
+      <circle cx="53" cy="193" r="10"/>
+      <circle cx="88" cy="303" r="10"/>
+      <circle cx="88" cy="248" r="10"/>
+    </g>
+    <use href="#driver" x="205" y="136"/>
+    <use href="#driver" x="205" y="248"/>
+    <use href="#driver" x="205" y="360"/>
+  </g>
+
+  <!-- Leave a gap between the electrical outputs and the optical input coupler. -->
+  <g transform="translate(383 248) scale(.7 1)">
+    <g fill="none" stroke="#68a9d6" stroke-width="11">
+      <path d="M-153 0h55M98 0h55"/>
+      <path d="M-98-112h-25v224h25M98-112h25v224H98"/>
+    </g>
+    <g fill="#a4c9e2" stroke="#457aa5" stroke-width="4">
+      <rect x="-139" y="-130" width="32" height="260" rx="6"/>
+      <rect x="107" y="-130" width="32" height="260" rx="6"/>
+    </g>
+    <use href="#modulator" y="-112"/>
+    <use href="#modulator"/>
+    <use href="#modulator" y="112"/>
+  </g>
+
+  <!-- Idealized four-level eye, not measurement data. -->
+  <g transform="translate(512 180) scale(.87 1)" stroke-linecap="round">
+    <use href="#transitions"/>
+    <use href="#transitions" transform="translate(151 0) scale(-1 1)"/>
+    <path d="M0 0h151M0 45h151M0 90h151M0 135h151" stroke="#356a98" stroke-width="6"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150">
+  <title>Differential driver and modulator</title>
+  <path d="M84 75H93C111 75 104 51 126 51H151C173 51 166 75 184 75H190M93 75C111 75 104 99 126 99H151C173 99 166 75 184 75" fill="none" stroke="#5f9fc9" stroke-width="5"/>
+  <g fill="none" stroke="#2d5275" stroke-width="3.6" stroke-linejoin="round">
+    <path d="M14 61H36M14 89H36M49 51H120M49 99H120"/>
+    <path d="M33 36L77 75L33 114Z" fill="#dcecf6"/>
+    <circle cx="15" cy="61" r="4" fill="#fff" stroke-width="2.7"/>
+    <circle cx="15" cy="89" r="4" fill="#fff" stroke-width="2.7"/>
+  </g>
+  <rect x="118" y="45" width="41" height="12" rx="2" fill="#2d5275"/>
+  <rect x="118" y="93" width="41" height="12" rx="2" fill="#2d5275"/>
+</svg>

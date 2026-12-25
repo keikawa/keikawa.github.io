@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 495">
+  <title>On-chip MOS transistor controlling a microring heater</title>
+  <rect x="53" y="100" width="554" height="295" fill="#edf4f8" stroke="#b5cbd9" stroke-width="4"/>
+
+  <!-- The optical bus is separated from the ring by a coupling gap. -->
+  <g fill="none" stroke="#6c9ec1" stroke-width="14">
+    <path d="M51 351H609"/>
+    <circle cx="420" cy="244" r="82"/>
+  </g>
+  <path d="M349 203A82 82 0 0 1 491 203" fill="none" stroke="#c39c65" stroke-width="25"/>
+
+  <!-- Low-side NMOS driver. The heater is the drain load. -->
+  <g fill="none" stroke="#365977" stroke-width="10">
+    <path d="M349 203H256V177H200M200 251H256V286"/>
+    <path d="M200 162V266M175 169V259M175 214H100" stroke-width="13"/>
+    <path d="M217 286H295M230 303H282M244 320H268"/>
+    <path d="M491 203H535V146M505 146H565"/>
+  </g>
+  <circle cx="104" cy="214" r="12" fill="#edf4f8" stroke="#365977" stroke-width="8"/>
+  <path fill="#365977" d="M335 189h28v28h-28zM477 189h28v28h-28z"/>
+</svg>
