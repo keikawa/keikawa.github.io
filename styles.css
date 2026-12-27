@@ -253,7 +253,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .footer-social { display: flex; align-items: center; gap: 17px; }
 .footer-social a { display: grid; width: 30px; height: 36px; place-items: center; }
 .footer-social img { display: block; width: 26px; height: 26px; object-fit: contain; }
-.footer-copyright { margin-top: 12px; color: var(--quiet); font-size: 13px; font-weight: 400; text-align: center; }
+.footer-copyright { margin-top: 20px; color: var(--quiet); font-size: 13px; font-weight: 400; text-align: center; }
 .award-dialog { width: fit-content; max-width: min(980px, 94vw); max-height: 92vh; padding: 0; border: 0; border-radius: 8px; background: #fff; box-shadow: 0 24px 70px rgba(0,0,0,.3); }
 .award-dialog::backdrop { background: rgba(20,23,22,.7); }
 .award-dialog form { display: flex; justify-content: flex-end; }
