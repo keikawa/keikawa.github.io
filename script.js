@@ -124,6 +124,38 @@ document.addEventListener("pointerdown", (event) => {
   if (!header.contains(event.target) && header.classList.contains("menu-open")) setMenuOpen(false, siteNav.contains(document.activeElement));
 });
 mobileMenu.addEventListener("change", () => setMenuOpen(false));
+
+// Keep the complete, newest-first list readable without JavaScript.
+const newsToggle = document.querySelector(".news-toggle");
+if (newsToggle) {
+  const items = document.querySelectorAll("#news-list > li");
+  const showAll = isJapanese ? `すべて表示（全${items.length}件）` : `Show all ${items.length} news items`;
+  const showLess = isJapanese ? "折りたたむ" : "Show less";
+  const limit = () => mobileMenu.matches ? 5 : 10;
+  let expanded = false;
+  const updateNews = () => {
+    const count = limit();
+    newsToggle.hidden = items.length <= count;
+    items.forEach((item, index) => { item.hidden = !expanded && index >= count; });
+    newsToggle.textContent = expanded ? showLess : showAll;
+    newsToggle.setAttribute("aria-expanded", String(expanded));
+  };
+  newsToggle.addEventListener("click", () => {
+    expanded = !expanded;
+    updateNews();
+    if (expanded) {
+      // Continue keyboard navigation at the first newly revealed item.
+      const next = items[limit()];
+      next.tabIndex = -1;
+      next.focus({ preventScroll: true });
+    } else {
+      newsToggle.scrollIntoView({ block: "nearest", behavior: "instant" });
+    }
+  });
+  mobileMenu.addEventListener("change", updateNews);
+  updateNews();
+}
+
 const updateHeaderHeight = () => {
   document.documentElement.style.setProperty("--header-height", `${header.getBoundingClientRect().height}px`);
 };

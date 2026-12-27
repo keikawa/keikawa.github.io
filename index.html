@@ -13,8 +13,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300..700&amp;family=Roboto:wght@300..700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=autospace1">
-    <script src="script.js?v=awards2" defer></script>
+    <link rel="stylesheet" href="styles.css?v=news1">
+    <script src="script.js?v=news1" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -60,7 +60,7 @@
 
       <section class="section" id="news" aria-labelledby="news-heading">
         <h2 id="news-heading" data-en="News" data-ja="ニュース">News</h2>
-        <ul class="news-list">
+        <ul class="news-list" id="news-list">
           <li>
             <time datetime="2026-12-23">2026.12</time>
             <span data-en="I gave an invited talk at the 9th meeting of the Laser Society of Japan’s Technical Committee on Optical Computing." data-ja="レーザー学会 第9回光コンピューティング技術専門委員会にて招待講演を行いました。">I gave an invited talk at the 9th meeting of the Laser Society of Japan’s Technical Committee on Optical Computing.</span>
@@ -102,6 +102,7 @@
             <span><span data-en="I gave an invited talk on electro-optic co-simulation at " data-ja="">I gave an invited talk on electro-optic co-simulation at </span><a href="https://www.radiowirelessweek.org/wp-content/uploads/2026/01/RWW2026_Final_Program_Book.pdf#page=20" target="_blank" rel="noreferrer">IEEE RWW 2026</a><span data-en="." data-ja=" にて、光電協調シミュレーションについて招待講演を行いました。">.</span></span>
           </li>
         </ul>
+        <button type="button" class="news-toggle" aria-controls="news-list" aria-expanded="false" hidden></button>
       </section>
 
       <section class="section topics-section" id="topics">
@@ -115,7 +116,7 @@
             </picture>
             <div class="topic-content">
               <h3 id="topic-1" data-en="Optical Transceivers for Data Centers" data-ja="データセンター向け大容量光トランシーバ">Optical Transceivers for Data Centers</h3>
-              <small data-en="Co-designing the optical modulator’s physical structure and the transistor-level topology of its driver enables high-speed, low-power optical transceivers. This work spans silicon, thin-film lithium niobate, and EML (EA-DFB) devices." data-ja="シリコン、薄膜LN、EML（EA-DFB）などを対象に、光変調器の構造から駆動回路のトランジスタ構成までを設計の自由度として活用し、高速かつ低消費電力な光トランシーバを実現します。">Co-designing the optical modulator’s physical structure and the transistor-level topology of its driver enables high-speed, low-power optical transceivers. This work spans silicon, thin-film lithium niobate, and EML (EA-DFB) devices.</small>
+              <small data-en="Co-designing the optical modulator’s physical structure and the transistor-level topology of its driver enables high-speed, low-power optical transceivers. This work spans silicon, thin-film lithium niobate, and EML devices." data-ja="シリコン、薄膜LN、EMLなどを対象に、光変調器の構造から駆動回路のトランジスタ構成までを設計の自由度として活用し、高速かつ低消費電力な光トランシーバを実現します。">Co-designing the optical modulator’s physical structure and the transistor-level topology of its driver enables high-speed, low-power optical transceivers. This work spans silicon, thin-film lithium niobate, and EML devices.</small>
               <span class="topic-more" lang="en">View more <span class="topic-chevron" aria-hidden="true"></span></span>
             </div>
           </a>
